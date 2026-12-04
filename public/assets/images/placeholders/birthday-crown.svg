@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="partyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="45%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#FBCFE8"/>
+    </linearGradient>
+    <linearGradient id="goldCrown" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#partyBg)"/>
+
+  <!-- Top-left: Floating Lilac & Gold Balloons -->
+  <path d="M95 170 Q95 250 120 300" fill="none" stroke="#FAF5FF" stroke-width="2.5"/>
+  <ellipse cx="95" cy="115" rx="44" ry="56" fill="#C084FC" stroke="#FAF5FF" stroke-width="3"/>
+  <ellipse cx="80" cy="95" rx="10" ry="18" transform="rotate(-20 80 95)" fill="#FFFFFF" opacity="0.5"/>
+
+  <path d="M175 190 Q175 260 150 305" fill="none" stroke="#FAF5FF" stroke-width="2.5"/>
+  <ellipse cx="175" cy="140" rx="38" ry="48" fill="#FDE047" stroke="#FAF5FF" stroke-width="3"/>
+
+  <!-- Top-right: Golden Royal Crown -->
+  <g transform="translate(465, 130) rotate(12)">
+    <polygon points="-70,35 -85,-35 -35,-5 0,-52 35,-5 85,-35 70,35" fill="url(#goldCrown)" stroke="#FFFBEB" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="-85" cy="-35" r="10" fill="#F472B6"/>
+    <circle cx="0" cy="-52" r="12" fill="#A855F7"/>
+    <circle cx="85" cy="-35" r="10" fill="#F472B6"/>
+    <rect x="-70" y="32" width="140" height="20" rx="8" fill="#F59E0B" stroke="#FFFBEB" stroke-width="3"/>
+    <circle cx="0" cy="10" r="12" fill="#EC4899" stroke="#FFFBEB" stroke-width="2"/>
+  </g>
+
+  <!-- Center: Two-Tier Birthday Cake with Candles -->
+  <g transform="translate(300, 355)">
+    <!-- Plate -->
+    <ellipse cx="0" cy="115" rx="165" ry="26" fill="#FAF5FF" stroke="#A855F7" stroke-width="4"/>
+    <!-- Bottom Tier -->
+    <rect x="-125" y="15" width="250" height="100" rx="18" fill="#E9D5FF" stroke="#6B21A8" stroke-width="5"/>
+    <path d="M-125 32 Q-90 62 -55 32 Q-20 62 15 32 Q50 62 85 32 Q115 58 125 32 L125 15 L-125 15 Z" fill="#F472B6"/>
+    <!-- Top Tier -->
+    <rect x="-85" y="-65" width="170" height="82" rx="16" fill="#FAF5FF" stroke="#6B21A8" stroke-width="5"/>
+    <path d="M-85 -45 Q-55 -20 -25 -45 Q5 -20 35 -45 Q65 -20 85 -45 L85 -65 L-85 -65 Z" fill="#C084FC"/>
+    <!-- Candles -->
+    <rect x="-45" y="-115" width="14" height="50" rx="4" fill="#F472B6" stroke="#6B21A8" stroke-width="3"/>
+    <rect x="-7" y="-122" width="14" height="57" rx="4" fill="#A855F7" stroke="#6B21A8" stroke-width="3"/>
+    <rect x="31" y="-115" width="14" height="50" rx="4" fill="#38BDF8" stroke="#6B21A8" stroke-width="3"/>
+    <!-- Flames -->
+    <path d="M-38 -142 Q-28 -124 -38 -118 Q-48 -124 -38 -142 Z" fill="#FDE047"/>
+    <path d="M0 -150 Q11 -131 0 -125 Q-11 -131 0 -150 Z" fill="#FDE047"/>
+    <path d="M38 -142 Q48 -124 38 -118 Q28 -124 38 -142 Z" fill="#FDE047"/>
+  </g>
+
+  <!-- Bottom-left & Bottom-right Confetti Ribbons -->
+  <rect x="45" y="485" width="60" height="60" rx="10" fill="#9333EA" stroke="#FAF5FF" stroke-width="4"/>
+  <rect x="70" y="485" width="12" height="60" fill="#FDE047"/>
+  <rect x="45" y="510" width="60" height="12" fill="#FDE047"/>
+
+  <path d="M470 500 L482 528 L512 532 L490 552 L496 582 L470 566 L444 582 L450 552 L428 532 L458 528 Z" fill="#FDE047" stroke="#6B21A8" stroke-width="3"/>
+  <circle cx="545" cy="455" r="14" fill="#F472B6"/>
+  <circle cx="515" cy="425" r="9" fill="#FAF5FF"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bobaBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDF4FF"/>
+      <stop offset="65%" stop-color="#F3E8FF"/>
+      <stop offset="100%" stop-color="#D8B4FE"/>
+    </linearGradient>
+    <linearGradient id="taroLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7E22CE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bobaBg)"/>
+
+  <!-- Checkered Pastel Tablecloth at Bottom -->
+  <rect x="0" y="450" width="600" height="150" fill="#A855F7" opacity="0.25"/>
+  <rect x="0" y="450" width="100" height="75" fill="#9333EA" opacity="0.25"/>
+  <rect x="200" y="450" width="100" height="75" fill="#9333EA" opacity="0.25"/>
+  <rect x="400" y="450" width="100" height="75" fill="#9333EA" opacity="0.25"/>
+  <rect x="100" y="525" width="100" height="75" fill="#9333EA" opacity="0.25"/>
+  <rect x="300" y="525" width="100" height="75" fill="#9333EA" opacity="0.25"/>
+  <rect x="500" y="525" width="100" height="75" fill="#9333EA" opacity="0.25"/>
+
+  <!-- Top-left: Floating Pastel Hearts -->
+  <path d="M95 110 C95 82 55 82 55 115 C55 145 95 168 95 168 C95 168 135 145 135 115 C135 82 95 82 95 110 Z" fill="#F472B6"/>
+  <path d="M165 170 C165 155 143 155 143 172 C143 189 165 202 165 202 C165 202 187 189 187 172 C187 155 165 155 165 170 Z" fill="#C084FC"/>
+
+  <!-- Top-right: Strawberry Pastry Macaron -->
+  <g transform="translate(475, 130) rotate(12)">
+    <rect x="-48" y="-26" width="96" height="24" rx="12" fill="#FBCFE8" stroke="#EC4899" stroke-width="3"/>
+    <rect x="-50" y="-4" width="100" height="12" rx="6" fill="#FAF5FF" stroke="#D8B4FE" stroke-width="2"/>
+    <rect x="-48" y="8" width="96" height="24" rx="12" fill="#FBCFE8" stroke="#EC4899" stroke-width="3"/>
+  </g>
+
+  <!-- Center: Giant Taro Boba Milk Tea Cup -->
+  <!-- Straw -->
+  <rect x="315" y="68" width="26" height="150" rx="10" transform="rotate(11 325 140)" fill="#F472B6" stroke="#831843" stroke-width="4"/>
+  <!-- Cup Body -->
+  <polygon points="200,205 400,205 372,495 228,495" fill="url(#taroLiquid)" stroke="#4C1D95" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Creamy Milk Swirl & Foam Dome -->
+  <path d="M200 205 Q300 120 400 205 Z" fill="#FAF5FF" stroke="#4C1D95" stroke-width="6"/>
+  <rect x="190" y="196" width="220" height="22" rx="11" fill="#A855F7" stroke="#4C1D95" stroke-width="4"/>
+  <!-- Cute Kawaii Face on Cup -->
+  <circle cx="268" cy="315" r="8" fill="#2E1065"/>
+  <circle cx="332" cy="315" r="8" fill="#2E1065"/>
+  <ellipse cx="250" cy="332" rx="10" ry="6" fill="#F9A8D4"/>
+  <ellipse cx="350" cy="332" rx="10" ry="6" fill="#F9A8D4"/>
+  <path d="M286 328 Q300 344 314 328" fill="none" stroke="#2E1065" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Tapioca Boba Pearls at Bottom of Cup -->
+  <circle cx="252" cy="465" r="14" fill="#2E1065"/>
+  <circle cx="284" cy="472" r="15" fill="#1E0B36"/>
+  <circle cx="318" cy="468" r="14" fill="#2E1065"/>
+  <circle cx="348" cy="462" r="13" fill="#1E0B36"/>
+  <circle cx="268" cy="438" r="13" fill="#3B0764"/>
+  <circle cx="305" cy="440" r="14" fill="#2E1065"/>
+  <circle cx="336" cy="435" r="13" fill="#3B0764"/>
+
+  <!-- Bottom-left: Lilac Coaster & Cookie -->
+  <circle cx="110" cy="495" r="45" fill="#FDE047" stroke="#B45309" stroke-width="4"/>
+  <circle cx="95" cy="482" r="6" fill="#78350F"/>
+  <circle cx="122" cy="488" r="7" fill="#78350F"/>
+  <circle cx="106" cy="512" r="6" fill="#78350F"/>
+
+  <!-- Bottom-right: Twinkling Sparkle Star & Boba Label -->
+  <path d="M495 450 L507 478 L535 490 L507 502 L495 530 L483 502 L455 490 L483 478 Z" fill="#FDE047" stroke="#A855F7" stroke-width="3"/>
+</svg>

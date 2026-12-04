@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="arcadeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E0B36"/>
+      <stop offset="55%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="ctrlBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF5FF"/>
+      <stop offset="100%" stop-color="#D8B4FE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#arcadeBg)"/>
+
+  <!-- Neon Grid Floor Perspective -->
+  <g stroke="#C084FC" stroke-opacity="0.35" stroke-width="2">
+    <line x1="0" y1="440" x2="600" y2="440"/>
+    <line x1="0" y1="485" x2="600" y2="485"/>
+    <line x1="0" y1="540" x2="600" y2="540"/>
+    <line x1="300" y1="440" x2="30" y2="600"/>
+    <line x1="300" y1="440" x2="170" y2="600"/>
+    <line x1="300" y1="440" x2="300" y2="600"/>
+    <line x1="300" y1="440" x2="430" y2="600"/>
+    <line x1="300" y1="440" x2="570" y2="600"/>
+  </g>
+
+  <!-- Top-left: Cat Ear Headphones -->
+  <g transform="translate(115, 115) rotate(-14)">
+    <path d="M-48 15 A48 48 0 0 1 48 15" fill="none" stroke="#F472B6" stroke-width="12" stroke-linecap="round"/>
+    <polygon points="-42,-22 -24,-55 -12,-28" fill="#F472B6"/>
+    <polygon points="42,-22 24,-55 12,-28" fill="#F472B6"/>
+    <rect x="-60" y="5" width="22" height="44" rx="11" fill="#FAF5FF" stroke="#9333EA" stroke-width="4"/>
+    <rect x="38" y="5" width="22" height="44" rx="11" fill="#FAF5FF" stroke="#9333EA" stroke-width="4"/>
+  </g>
+
+  <!-- Top-right: Pixel Hearts -->
+  <g fill="#F472B6" stroke="#FAF5FF" stroke-width="3">
+    <rect x="440" y="65" width="24" height="24"/>
+    <rect x="488" y="65" width="24" height="24"/>
+    <rect x="428" y="89" width="96" height="24"/>
+    <rect x="440" y="113" width="72" height="24"/>
+    <rect x="464" y="137" width="24" height="24"/>
+  </g>
+
+  <!-- Center: Pastel Purple Gamepad Controller -->
+  <g transform="translate(300, 305)">
+    <path d="M-30 -60 Q0 -95 20 -130" fill="none" stroke="#E9D5FF" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-145" y="-68" width="290" height="136" rx="64" fill="url(#ctrlBody)" stroke="#581C87" stroke-width="6"/>
+    <circle cx="-115" cy="48" r="46" fill="#E9D5FF" stroke="#581C87" stroke-width="5"/>
+    <circle cx="115" cy="48" r="46" fill="#E9D5FF" stroke="#581C87" stroke-width="5"/>
+    <rect x="-135" y="-58" width="270" height="106" rx="50" fill="url(#ctrlBody)"/>
+    <!-- D-Pad -->
+    <rect x="-102" y="-12" width="52" height="20" rx="5" fill="#6B21A8"/>
+    <rect x="-86" y="-28" width="20" height="52" rx="5" fill="#6B21A8"/>
+    <!-- ABXY Colored Buttons -->
+    <circle cx="76" cy="-24" r="12" fill="#FDE047"/>
+    <circle cx="104" cy="0" r="12" fill="#F472B6"/>
+    <circle cx="76" cy="24" r="12" fill="#38BDF8"/>
+    <circle cx="48" cy="0" r="12" fill="#A855F7"/>
+    <!-- Center Logo Pill -->
+    <rect x="-18" y="-14" width="36" height="16" rx="8" fill="#C084FC"/>
+  </g>
+
+  <!-- Bottom-left: Golden Trophy Star -->
+  <polygon points="95,465 110,498 145,502 118,526 126,560 95,542 64,560 72,526 45,502 80,498" fill="#FDE047" stroke="#FFFFFF" stroke-width="3"/>
+
+  <!-- Bottom-right: Music Note & Spark -->
+  <circle cx="485" cy="535" r="20" fill="#38BDF8"/>
+  <rect x="500" y="455" width="10" height="80" fill="#38BDF8"/>
+  <path d="M500 455 L545 445 L545 462 L500 472 Z" fill="#F472B6"/>
+</svg>

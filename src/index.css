@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Primary Light Purple / Lavender Palette */
+    --color-bg-primary: #FAF5FF;
+    --color-bg-surface: #F5EDFD;
+    --color-bg-card: rgba(255, 255, 255, 0.85);
+    --color-purple-primary: #9333EA;
+    --color-purple-secondary: #A855F7;
+    --color-purple-light: #C084FC;
+    --color-purple-soft: #D8B4FE;
+    --color-purple-whisper: #F3E8FF;
+    --color-purple-cream: #FDF8FF;
+    --color-text-main: #260A3E;
+    --color-text-muted: #6B408A;
+    --color-accent-pink: #F472B6;
+    --color-accent-gold: #FDE047;
+  }
+
+  [data-theme="dark"] {
+    --color-bg-primary: #150926;
+    --color-bg-surface: #200E38;
+    --color-bg-card: rgba(32, 14, 56, 0.75);
+    --color-text-main: #FAF5FF;
+    --color-text-muted: #D8B4FE;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    position: fixed;
+    inset: 0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-main);
+  }
+}
+
+/* Custom Typography */
+.font-cursive {
+  font-family: 'Great Vibes', 'Dancing Script', cursive;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-cozy {
+  font-family: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Frosted Lavender Glass Effects */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(192, 132, 252, 0.35);
+  box-shadow: 0 10px 32px 0 rgba(147, 51, 234, 0.12);
+}
+
+.glass-panel-dark {
+  background: rgba(26, 11, 46, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(192, 132, 252, 0.25);
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.45);
+}
+
+.glass-card-lavender {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(243, 232, 255, 0.8) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(216, 180, 254, 0.5);
+  box-shadow: 0 8px 24px -4px rgba(168, 85, 247, 0.15);
+}
+
+/* Soft Dotted Paper / Scrapbook texture */
+.paper-texture-lavender {
+  background-color: #FAF5FF;
+  background-image: radial-gradient(#a855f722 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.paper-texture-lavender-dark {
+  background-color: #150926;
+  background-image: radial-gradient(#c084fc18 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.polaroid-card {
+  background: #FFFFFF;
+  box-shadow: 0 10px 25px -5px rgba(107, 33, 168, 0.18), 0 8px 10px -6px rgba(107, 33, 168, 0.1);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+
+.polaroid-card:hover {
+  transform: translateY(-4px) rotate(1deg);
+  box-shadow: 0 20px 35px -8px rgba(147, 51, 234, 0.25);
+}
+
+/* Custom Lavender Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(243, 232, 255, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C084FC;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A855F7;
+}
+
+/* Dreamy Floating & Soft Shimmer Keyframes */
+@keyframes cloudDrift {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-8px) translateX(6px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; transform: scale(0.98); }
+  50% { opacity: 1; transform: scale(1.02); filter: drop-shadow(0 0 12px #C084FC); }
+}
+
+@keyframes softTwinkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.animate-cloud {
+  animation: cloudDrift 7s ease-in-out infinite;
+}
+
+.animate-glow {
+  animation: pulseGlow 3.5s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: softTwinkle 3s ease-in-out infinite;
+}
