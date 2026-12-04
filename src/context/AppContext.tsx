@@ -149,7 +149,7 @@ const LS_GATE_INSTALLED_KEY = 'mae_gate_installed';
 const LS_GATE_INSTALL_TIME_KEY = 'mae_gate_install_time';
 const GATE_LOCK_MINUTES = 20;
 
-export const VALID_USER_NAMES = ['mae', 'maey', 'maepookie', 'pookie', 'flower', 'abby', 'flowertest', 'maetest', 'test'];
+export const VALID_USER_NAMES = ['mae', 'maey', 'maepookie', 'pookie', 'maetest', 'test'];
 export const VALID_FRIEND_NAMES = ['brett', 'josh', 'tawag', 'friend', 'bestie', 'heybrett', 'bretttest'];
 
 // Global capture for PWA install prompt to ensure it's never missed on Android/Chrome
